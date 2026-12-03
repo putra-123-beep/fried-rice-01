@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """The Seriously Upgraded Fried Rice Recipe — entry "U2".
 
-Writes one complete fried rice recipe, verbatim, to /output/entry.txt.
-Salted-egg yolks rubbed gold into the rice; curry leaves crackled in
-hot oil; light Shaoxing sauce for aromatic depth. Mock-judged vs the
-five strongest real field entries (see
-mock-20261203-friedrice/results-r5.json): the only draft in 31 with a
-head-to-head ord1 win vs keepo (0.90).
+Prints a single complete fried rice recipe, word for word, into
+/output/entry.txt. Salted duck-egg yolks are rubbed into day-old
+rice until it turns gold, curry leaves are crackled in hot oil,
+and a light Shaoxing-spiked sauce keeps the flavour aromatic
+rather than heavy. Judged in mock duels against the five strongest
+real entries in the field (full scores in
+mock-20261203-friedrice/results-r5.json): across 31 drafts this
+is the only one that ever won a head-to-head first-order duel
+against keepo, at 0.90.
 """
 
 import os
